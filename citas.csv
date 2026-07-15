@@ -1,0 +1,4 @@
+anexo,paciente,especialidad,fecha,hora,audio_especialidad
+1001,Abiatar Ramirez,Cardiologia,2025-12-02,08:30,custom/esp_cardiologia
+1002,Felipe Gonzalez,Dermatologia,2025-10-20,18:00,custom/esp_dermatologia
+1003,Alberto Cruz,Traumatologia,2025-11-16,15:15,custom/esp_traumatologia
